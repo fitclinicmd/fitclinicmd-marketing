@@ -4,7 +4,11 @@
 // RULES (Michael / counsel, 2026-11-06 preview authorization):
 // - Customer retail only. Never store or render pharmacy cost or profit.
 // - Believe Rx: peptides + GLP-1s. Vios: TRT kits.
-// - Enclomiphene and Connect are OFF this storefront (LegitScript / NewStartMD).
+// - Enclomiphene (in ANY form) and Connect are OFF this storefront
+//   (LegitScript / NewStartMD). That means neither the standalone "Enclomiphene
+//   Only" line NOR "TRT Complete" (whose kit contains enclomiphene 12.5 mg) is
+//   listed here — only TRT Core. Enclomiphene and TRT Complete live on NewStartMD.
+//   (Michael, 2026-12-07.)
 // - $40 flat shipping applies to Believe Rx orders only. TRT kit monthly price
 //   already includes shipping to the patient.
 // - Product-name amounts (e.g. "1 mg", "10 mg") are pharmacy vial preparations
@@ -107,20 +111,16 @@ export const GLP1_LADDERS: Glp1Ladder[] = [
   },
 ];
 
-/** Vios TRT kits on the FitClinicMD tab. Enclomiphene Only deliberately omitted. */
+/** Vios TRT kit on the FitClinicMD tab. Only TRT Core is listed here: the
+ *  standalone "Enclomiphene Only" line AND "TRT Complete" (its kit contains
+ *  enclomiphene 12.5 mg) are both kept off FitClinicMD per the enclomiphene rule
+ *  (Michael, 2026-12-07). Both are carried on NewStartMD instead. */
 export const TRT_KITS: CatalogItem[] = [
   {
     name: "TRT Core",
     packageNote:
       "Monthly kit: testosterone cypionate 200 mg/mL (5 mL vial), anastrozole 0.5 mg (8 capsules), and 10 syringes — kit contents from the source list, not a prescribed dose.",
     retailUsd: 149.99,
-    pharmacy: "Vios",
-  },
-  {
-    name: "TRT Complete",
-    packageNote:
-      "Monthly kit: everything in TRT Core plus enclomiphene 12.5 mg (30 capsules) — kit contents from the source list, not a prescribed dose.",
-    retailUsd: 199.99,
     pharmacy: "Vios",
   },
 ];
@@ -132,5 +132,5 @@ export const CATALOG_DISCLOSURES = [
   "Amounts appearing in GLP-1 product names (for example “1 mg” or “10 mg”) describe the pharmacy vial preparation on the source list. They are not prescribed patient doses. Your licensed provider determines any dose.",
   `Peptides and GLP-1 medications ship from Believe Rx. Customer shipping is a flat $${BELIEVE_SHIPPING_USD} per Believe Rx order (all 50 states on the source list).`,
   "TRT kits ship from Vios. The monthly kit price already includes shipping to the patient (all 50 states on the source list).",
-  "Enclomiphene-only and Connect products are not on this FitClinicMD storefront.",
+  "Enclomiphene (including the TRT Complete kit) and Connect are not on this FitClinicMD storefront.",
 ] as const;

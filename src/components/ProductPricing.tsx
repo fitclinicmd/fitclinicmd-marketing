@@ -96,7 +96,7 @@ export default function ProductPricing() {
           Men&apos;s health — TRT kits
         </h2>
         <p className="mt-2 text-sm text-ink-muted">
-          Vios. Monthly kit price includes shipping to the patient. Enclomiphene-only is not offered
+          Vios. Monthly kit price includes shipping to the patient. Enclomiphene is not offered
           on this FitClinicMD list.
         </p>
         <Card className="mt-4">
