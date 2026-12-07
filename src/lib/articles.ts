@@ -156,43 +156,53 @@ export const ARTICLES: Article[] = [
     slug: "compounded-medication-explained",
     title: "Compounded medication, explained",
     summary:
-      "What it means when a medication is \"compounded,\" how that differs from a product off a pharmacy shelf, why it isn't FDA-approved, and the questions worth asking.",
+      "What compounded medication means, how compounded semaglutide and tirzepatide differ from FDA-approved products, and questions to ask before an evaluation.",
     topic: "How this works",
-    updated: "2026-08-01",
+    updated: "2026-11-11",
     readMinutes: 5,
     status: "PUBLISHED",
     body: [
       {
         type: "p",
-        text: "A lot of the medication offered through telehealth wellness programs — including peptides — is \"compounded.\" It's a word people see and skip past. It's worth understanding, because it changes what you're getting and what questions to ask.",
+        text: "Compounded medication is not the same as an FDA-approved commercial product. That distinction matters when you see semaglutide or tirzepatide discussed online: an FDA-approved brand product and a compounded preparation are not interchangeable labels, and evidence for one should not be presented as evidence for the other. Here is what \"compounded\" means and what to ask before an evaluation.",
       },
       { type: "h2", text: "What \"compounded\" means" },
       {
         type: "p",
-        text: "A compounded medication is prepared by a licensed pharmacy for an individual patient, based on a prescription from a licensed provider, rather than mass-manufactured in fixed doses. Compounding pharmacies in the U.S. generally operate under what are known as 503A and 503B frameworks. It's an established part of medicine — it's how a patient can get a specific formulation or strength that isn't available as a standard commercial product.",
+        text: "A compounded medication is prepared by a licensed pharmacy for a specific prescription or under an applicable compounding framework, rather than mass-manufactured as an FDA-approved commercial product. In the U.S., compounding pharmacies may operate under 503A or 503B rules. Whether a prescription is appropriate is a clinician's decision after an evaluation; this article does not promise a prescription or treatment availability.",
       },
-      { type: "h2", text: "How it differs from a product off the shelf" },
+      { type: "h2", text: "How compounded medications differ from FDA-approved products" },
       {
         type: "ul",
         items: [
-          "A commercially manufactured drug is made in large batches and reviewed and approved by the FDA for a specific use.",
-          "A compounded preparation is made for you. Because each preparation is individualized, compounded medications are not FDA-approved — the FDA does not review individual compounded formulations for safety or effectiveness.",
-          "That is not the same as \"unregulated.\" The pharmacy is state-licensed and the medication is dispensed only on a valid prescription from a provider licensed in your state.",
+          "An FDA-approved commercial drug has been reviewed by the FDA for the specific product, formulation, and uses described in its approval.",
+          "Compounded semaglutide and compounded tirzepatide are compounded preparations, not the FDA-approved branded products that contain semaglutide or tirzepatide. They are not FDA-approved, and the FDA does not review each compounded formulation for safety or effectiveness.",
+          "Evidence from studies of an FDA-approved brand product describes that approved product. It should not be presented as evidence of results for a compounded preparation.",
+          "Compounding is not the same as saying every pharmacy or preparation is identical. Pharmacy licensing, formulation, quality controls, and clinical appropriateness are separate questions to ask.",
         ],
       },
       {
         type: "callout",
-        text: "Compounded medications are prepared by a state-licensed pharmacy for an individual patient. They have not been evaluated or approved by the FDA as safe or effective for the treatment of any condition.",
+        text: "Compounded semaglutide and compounded tirzepatide are not FDA-approved products. Do not confuse an FDA-approved brand's labeling or study results with evidence for a compounded preparation.",
+      },
+      { type: "h2", text: "A quick FDA-status check" },
+      {
+        type: "p",
+        text: "The FDA status of a peptide can change, and a panel discussion or recommendation is not the same as FDA approval. For a sourced overview of how to read those distinctions, see Peptides and the FDA — where things actually stand.",
+        links: [
+          { text: "Peptides and the FDA — where things actually stand", href: "/peptides/fda-status" },
+        ],
       },
       { type: "h2", text: "Questions worth asking any clinic" },
       {
         type: "p",
-        text: "Whether you're considering us or anyone else, these are reasonable things to ask before you start:",
+        text: "Whether you're considering a clinic or simply comparing information, these are reasonable questions to ask before any treatment decision:",
       },
       {
         type: "ul",
         items: [
-          "Who evaluates me, and are they licensed in my state? A prescription should follow an actual evaluation, not a checkout page.",
+          "What evaluation would come first, and is the clinician licensed where I am? A prescription, if one is considered, should follow an evaluation, not a checkout page.",
+          "Can the clinician explain whether any evidence cited applies to an FDA-approved product or a compounded preparation?",
           "Is the pharmacy licensed, and where is my medication made?",
           "What are the realistic expectations, and what are the risks and side effects for someone like me?",
           "How does billing work, and how do I cancel if I want to stop?",
@@ -201,7 +211,7 @@ export const ARTICLES: Article[] = [
       },
       {
         type: "callout",
-        text: "This article is general information, not medical advice. Whether a compounded therapy is appropriate for you is decided by a licensed provider after an evaluation.",
+        text: "This article is general education, not medical advice. It does not promise a prescription, medication, treatment availability, or a result. Whether any treatment is appropriate is decided by a licensed provider after an evaluation.",
       },
     ],
   },
@@ -564,15 +574,15 @@ export const ARTICLES: Article[] = [
     slug: "glp-1-dosing-safety",
     title: "How dosing errors happen with compounded GLP-1 medicines — and how to avoid them",
     summary:
-      "mg, mL, and syringe “units” are not the same thing. Here's why compounded-vial dosing mistakes happen, and what to confirm with your pharmacy before your first injection.",
+      "Compounded GLP-1 dosing depends on vial concentration and syringe markings. Learn why mg, mL, and units differ, and when to ask a clinician or pharmacist.",
     topic: "Using your medication",
-    updated: "2026-09-22",
+    updated: "2026-11-04",
     readMinutes: 6,
     status: "PUBLISHED",
     body: [
       {
         type: "p",
-        text: "Compounded GLP-1 medicines are sometimes dispensed in multi-dose vials that you draw from with a syringe — a different process than a branded, pre-filled pen. When milligrams (mg), milliliters (mL), and syringe “units” get mixed up, people can accidentally take far more medicine than intended. The FDA has publicly warned patients, providers, and compounders about exactly these dosing errors. This page explains the label language; it does not replace a teach-back with your pharmacy.",
+        text: "Compounded GLP-1 medicines may be dispensed in multi-dose vials that you draw with a syringe, unlike many approved-brand products supplied in prefilled pens. The amount on a prescription, the liquid volume, and the syringe markings are different measurements. The concentration on the specific vial determines how they relate. The FDA has warned about dosing errors involving compounded semaglutide. This article explains the labels and safety questions to raise with a pharmacist or licensed clinician; it is not a dosing guide.",
       },
       { type: "h2", text: "mg, mL, and “units” are three different things" },
       {
@@ -586,6 +596,17 @@ export const ARTICLES: Article[] = [
       {
         type: "p",
         text: "Never assume “10 units,” “0.5 mL,” and “2.5 mg” are interchangeable. They are related only through the concentration printed on your specific vial and the syringe your pharmacy told you to use. Copying a friend's dose, a social-media chart, or an old vial's instructions can be dangerous, because those may assume a different concentration.",
+      },
+      {
+        type: "h2",
+        text: "Approved-brand evidence is not compounded-drug evidence",
+      },
+      {
+        type: "p",
+        text: "Clinical studies of an FDA-approved GLP-1 product evaluate that specific product, dose, formulation, and study population under the conditions of the trial. Those findings should not be presented as proof that a compounded preparation has the same safety, effectiveness, quality, or consistency. Compounded medicines are not FDA-approved, and the FDA does not review an individual compounded preparation for safety or effectiveness before it is dispensed. Read Peptides and the FDA — where things actually stand for a plain-language overview.",
+        links: [
+          { text: "Peptides and the FDA — where things actually stand", href: "/peptides/fda-status" },
+        ],
       },
       { type: "h2", text: "How people have drawn several times the intended dose" },
       {
@@ -603,7 +624,7 @@ export const ARTICLES: Article[] = [
         type: "ul",
         items: [
           "Read the pharmacy label and vial label together — drug, concentration (mg/mL), beyond-use date, storage, and prescribed dose.",
-          "Confirm the concentration with the pharmacy or your provider if anything is unclear or different from what you expected.",
+          "Confirm the concentration with the dispensing pharmacy, and ask the licensed clinician who evaluated you to explain the prescribed plan if anything is unclear or different from what you expected.",
           "Ask for a teach-back: have someone walk through how your mg dose converts to the volume or markings you'll use.",
           "Use only the syringe type your pharmacy specified — don't substitute a different scale.",
           "Write the plan in plain words (“My dose is X mg. For this vial, that's Y mL / Z markings”) and keep it with the vial.",
@@ -615,9 +636,14 @@ export const ARTICLES: Article[] = [
         type: "p",
         text: "After a larger-than-intended dose, people may have severe or lasting nausea, vomiting, abdominal pain, dizziness, or signs of dehydration. Seek urgent or emergency care for persistent vomiting you can't keep fluids down against, severe abdominal pain, fainting, chest pain or trouble breathing, severe allergic symptoms, or confusion — and bring the vial, syringe, and label. In the U.S. you can also call Poison Control at 1-800-222-1222; call 911 for life-threatening emergencies.",
       },
+      { type: "h2", text: "How a clinician determines whether a medication is appropriate" },
+      {
+        type: "p",
+        text: "A licensed clinician determines whether any medication is appropriate after an evaluation that considers your health history, current medicines, relevant risks, and, when indicated, labs. That evaluation also determines whether a prescription is appropriate and what instructions apply. A chart, questionnaire, social-media post, or another person's vial cannot determine your dose. FitClinicMD is pre-launch and is not accepting patients; this article does not promise a prescription, medication, or result.",
+      },
       {
         type: "callout",
-        text: "Education only — not medical advice, and not a dosing guide. Compounded medicines are not FDA-approved. Follow your own prescription, the concentration on your own vial, and your licensed pharmacist and clinician. FitClinicMD services are for adults 18+.",
+        text: "Education only — not medical advice and not a dosing guide. Compounded medicines are not FDA-approved, and approved-brand clinical evidence should not be treated as evidence for a compounded preparation. Follow the prescription and vial instructions provided for you by your licensed clinician and dispensing pharmacy. FitClinicMD is pre-launch and is not accepting patients.",
       },
     ],
     sources: [
