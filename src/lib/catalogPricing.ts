@@ -33,7 +33,11 @@ export type CatalogItem = {
 };
 
 export type Glp1Ladder = {
-  /** Plain line name: Semaglutide/Tirzepatide × Glycine/B12. */
+  /** Customer-facing product name (Michael, 2026-12-07 "Family + Boost" scheme).
+   *  Semaglutide = Trim, Tirzepatide = Shift; the B12 version is the "Boost". */
+  brandName: string;
+  /** Plain line name: Semaglutide/Tirzepatide × Glycine/B12. Shown as the
+   *  subtitle so the compounded molecule is always visible under the brand name. */
   lineName: string;
   pharmacy: "Believe Rx";
   /** One vial per month — ladder by pharmacy vial preparation on the source list. */
@@ -64,6 +68,7 @@ export const PEPTIDE_RETAIL: CatalogItem[] = [
 
 export const GLP1_LADDERS: Glp1Ladder[] = [
   {
+    brandName: "Trim",
     lineName: "Semaglutide + Glycine",
     pharmacy: "Believe Rx",
     tiers: [
@@ -75,6 +80,7 @@ export const GLP1_LADDERS: Glp1Ladder[] = [
     ],
   },
   {
+    brandName: "Trim Boost",
     lineName: "Semaglutide + B12",
     pharmacy: "Believe Rx",
     tiers: [
@@ -86,6 +92,7 @@ export const GLP1_LADDERS: Glp1Ladder[] = [
     ],
   },
   {
+    brandName: "Shift",
     lineName: "Tirzepatide + Glycine",
     pharmacy: "Believe Rx",
     tiers: [
@@ -98,6 +105,7 @@ export const GLP1_LADDERS: Glp1Ladder[] = [
     ],
   },
   {
+    brandName: "Shift Boost",
     lineName: "Tirzepatide + B12",
     pharmacy: "Believe Rx",
     tiers: [
