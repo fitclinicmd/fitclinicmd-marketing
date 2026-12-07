@@ -70,16 +70,17 @@ export default function ProductPricing() {
           GLP-1 medications
         </h2>
         <p className="mt-2 text-sm text-ink-muted">
-          Four lines — Semaglutide or Tirzepatide with Glycine or B12. Same retail price for Glycine
-          or B12 at each ladder step. One vial per month on the source list. Believe Rx; flat{" "}
+          Four lines — Trim and Trim Boost (compounded semaglutide) and Shift and Shift Boost
+          (compounded tirzepatide); the Boost version adds B12. Same retail price at each ladder
+          step whichever you choose. One vial per month on the source list. Believe Rx; flat{" "}
           {formatUsd(BELIEVE_SHIPPING_USD)} shipping per order.
         </p>
         <div className="mt-4 grid gap-6 lg:grid-cols-2">
           {GLP1_LADDERS.map((ladder) => (
-            <Card key={ladder.lineName}>
+            <Card key={ladder.brandName}>
               <div className="mb-2 border-b border-ink/10 pb-3">
-                <h3 className="text-lg text-clinic">{ladder.lineName}</h3>
-                <p className="mt-1 text-xs text-ink-muted">Pharmacy partner: {ladder.pharmacy}</p>
+                <h3 className="text-lg text-clinic">{ladder.brandName}</h3>
+                <p className="mt-1 text-xs text-ink-muted">{ladder.lineName} · {ladder.pharmacy}</p>
               </div>
               <ul>
                 {ladder.tiers.map((item) => (
