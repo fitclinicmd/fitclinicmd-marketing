@@ -137,8 +137,8 @@ export const PEPTIDES: Peptide[] = [
         "reason": "adds targeted visceral-fat and lean-mass support through the growth-hormone axis."
       }
     ],
-    "updated": "2026-09-22",
-    "boxedWarning": "Boxed warning (class): semaglutide and other GLP-1 medicines carry an FDA boxed warning for the risk of thyroid C-cell tumors seen in rodent studies. Do not use if you or a family member has had medullary thyroid carcinoma (MTC) or Multiple Endocrine Neoplasia syndrome type 2 (MEN2). A compounded semaglutide preparation is not FDA-approved Ozempic, Wegovy, or Rybelsus, and is not an interchangeable generic of the brand product — confirm the concentration and draw volume before any injection. Always follow the Medication Guide for the exact product you are prescribed.",
+    "updated": "2026-12-07",
+    "boxedWarning": "Boxed warning (class): semaglutide and other GLP-1 medicines carry an FDA boxed warning for the risk of thyroid C-cell tumors seen in rodent studies. Do not use if you or a family member has had medullary thyroid carcinoma (MTC) or Multiple Endocrine Neoplasia syndrome type 2 (MEN2). A compounded semaglutide preparation is not FDA-approved Ozempic, Wegovy, or Rybelsus, and is not an interchangeable generic of the brand product — confirm the concentration and draw volume before any injection. Always follow the Medication Guide for the exact product you are prescribed. In November 2026 the FDA added a class-wide label warning about NAION (non-arteritic anterior ischemic optic neuropathy), a rare eye condition, for GLP-1 medicines.",
     "sources": [
       {
         "title": "Drugs@FDA — official approved labels",
@@ -199,8 +199,8 @@ export const PEPTIDES: Peptide[] = [
         "reason": "adds visceral-fat and lean-mass support through the growth-hormone axis."
       }
     ],
-    "updated": "2026-09-22",
-    "boxedWarning": "Boxed warning (class): tirzepatide carries the same FDA boxed warning as other GLP-1/GIP medicines for the risk of thyroid C-cell tumors seen in rodent studies. Do not use if you or a family member has had medullary thyroid carcinoma (MTC) or Multiple Endocrine Neoplasia syndrome type 2 (MEN2). Tirzepatide is a distinct molecule, not “stronger Ozempic.” A compounded tirzepatide preparation is not FDA-approved Mounjaro or Zepbound and is not an interchangeable generic — confirm the concentration and measuring instructions before any injection. Always follow the Medication Guide for the exact product you are prescribed.",
+    "updated": "2026-12-07",
+    "boxedWarning": "Boxed warning (class): tirzepatide carries the same FDA boxed warning as other GLP-1/GIP medicines for the risk of thyroid C-cell tumors seen in rodent studies. Do not use if you or a family member has had medullary thyroid carcinoma (MTC) or Multiple Endocrine Neoplasia syndrome type 2 (MEN2). Tirzepatide is a distinct molecule, not “stronger Ozempic.” A compounded tirzepatide preparation is not FDA-approved Mounjaro or Zepbound and is not an interchangeable generic — confirm the concentration and measuring instructions before any injection. Always follow the Medication Guide for the exact product you are prescribed. In November 2026 the FDA added a class-wide label warning about NAION (non-arteritic anterior ischemic optic neuropathy), a rare eye condition, for GLP-1 medicines.",
     "sources": [
       {
         "title": "Drugs@FDA — official approved labels",

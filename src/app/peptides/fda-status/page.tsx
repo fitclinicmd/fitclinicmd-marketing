@@ -26,6 +26,7 @@ const TIMELINE: [string, string][] = [
   ["Jun 2026", "Reporting shows most of the newly appointed committee members prescribe, produce or sell peptides. Days later, FDA’s own career review scientists publish assessments recommending against all seven."],
   ["23–24 Jul 2026", "The committee meets over two days and votes."],
   ["Aug 2026", "No FDA action. The recommendations sit unadopted."],
+  ["Oct 2026", "HHS issues an interim enforcement-discretion policy for 503A compounding of the six recommended peptides (BPC-157, KPV, TB-500, MOTS-c, Semax, Epitalon) under specified conditions, pending rulemaking (Federal Register, 30 Oct 2026). It is not FDA approval and does not place them on the 503A Bulks List; a patient-specific prescription is still required, and it does not bind state regulators."],
 ];
 
 const VOTE: [string, string, string, string][] = [
@@ -38,8 +39,14 @@ const VOTE: [string, string, string, string][] = [
   ["Emideltide (DSIP)", "Opioid withdrawal, insomnia", "6–7–1", "Rejected"],
 ];
 
-/** Every URL confirmed to resolve on 2026-09-04 before shipping. */
+/** Every URL confirmed to resolve on 2026-09-04 before shipping; the Oct-2026 HHS item added 2026-12-07. */
 const SOURCES: Source[] = [
+  {
+    href: "https://www.federalregister.gov/documents/2026/10/30/2026-22192",
+    title: "Enforcement discretion policy regarding 503A compounding using certain peptide bulk drug substances",
+    publisher: "Federal Register, 30 October 2026 (FR Doc. 2026-22192; Docket HHS-OASH-2026-0496)",
+    note: "The HHS interim enforcement-discretion policy naming the six peptides — not FDA approval, and not inclusion on the 503A Bulks List.",
+  },
   {
     href: "https://www.fda.gov/advisory-committees/advisory-committee-calendar/july-23-24-2026-meeting-pharmacy-compounding-advisory-committee-07232026",
     title: "July 23-24, 2026 meeting of the Pharmacy Compounding Advisory Committee",
@@ -118,10 +125,15 @@ export default function FdaStatus() {
       <Container className="py-12">
         <article className="mx-auto max-w-3xl">
           <p className="rounded-xl2 border border-accent/40 bg-accent-light/40 p-5 leading-relaxed text-ink">
-            <strong>The short version:</strong> in July an FDA advisory panel voted to recommend six peptides
+            <strong>The short version:</strong> in July 2026 an FDA advisory panel voted to recommend six peptides
             for a list that would let compounding pharmacies make them. It made headlines as though the FDA
-            had approved peptides. It did not. The panel only advises, the agency has not acted on it, and it is
-            still not legal to compound any of the six. A rule change, if it comes at all, is likely years out.
+            had approved peptides. It did not. In October 2026, HHS followed with an interim
+            <em> enforcement-discretion</em> policy (Federal Register, Oct 30 2026): it says the government will not
+            pursue enforcement against 503A compounding of those six peptides, under specified conditions, while
+            rulemaking is pending. That is still <strong>not</strong> FDA approval, and the peptides are
+            <strong> not</strong> on the 503A Bulks List — a patient-specific prescription is required, the policy
+            is interim, and it does not bind state regulators. A full rule change, if it comes at all, is likely
+            years out.
           </p>
 
           <section className="mt-10">
